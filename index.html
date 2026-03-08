@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Приглашение для Кряквы</title>
+    <style>
+        :root {
+            --primary-color: #4A90E2; /* Dental Blue */
+            --accent-color: #F5A623; /* Duck Orange */
+            --bg-color: #E3F2FD;
+            --text-color: #333;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            background-image: radial-gradient(#B3E5FC 1px, transparent 1px);
+            background-size: 20px 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .card {
+            background: white;
+            width: 90%;
+            max-width: 500px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            overflow: hidden;
+            text-align: center;
+            position: relative;
+            border: 4px solid white;
+        }
+
+        .header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 30px 20px;
+            position: relative;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 1.8rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .header p {
+            margin: 5px 0 0;
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+
+        .icon-container {
+            font-size: 4rem;
+            margin-top: -30px;
+            background: white;
+            width: 80px;
+            height: 80px;
+            line-height: 80px;
+            border-radius: 50%;
+            display: inline-block;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            border: 3px solid var(--primary-color);
+        }
+
+        .content {
+            padding: 40px 30px;
+        }
+
+        .recipient {
+            font-size: 1.5rem;
+            color: var(--text-color);
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        .highlight-name {
+            color: var(--accent-color);
+            font-size: 2rem;
+            display: block;
+            margin: 10px 0;
+            text-shadow: 1px 1px 0px rgba(0,0,0,0.1);
+        }
+
+        .message {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+
+        .details-box {
+            background-color: #f9f9f9;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 30px;
+            border: 1px dashed #ccc;
+        }
+
+        .detail-item {
+            margin: 10px 0;
+            font-weight: 500;
+        }
+
+        .btn {
+            background-color: var(--accent-color);
+            color: white;
+            border: none;
+            padding: 15px 40px;
+            font-size: 1.1rem;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+            text-decoration: none;
+            display: inline-block;
+            font-weight: bold;
+            box-shadow: 0 4px 15px rgba(245, 166, 35, 0.4);
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(245, 166, 35, 0.6);
+        }
+
+        .footer {
+            padding: 20px;
+            font-size: 0.8rem;
+            color: #999;
+            background-color: #f4f4f4;
+        }
+
+        /* Decorative elements */
+        .decoration {
+            position: absolute;
+            font-size: 2rem;
+            opacity: 0.2;
+            z-index: 0;
+        }
+        .dec-1 { top: 20px; left: 20px; transform: rotate(-20deg); }
+        .dec-2 { bottom: 20px; right: 20px; transform: rotate(20deg); }
+
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="decoration dec-1">🦷</div>
+        <div class="decoration dec-2">🦆</div>
+
+        <div class="header">
+            <h1>Стоматология<br>«Белый Клюв»</h1>
+            <p>Лучший сервис для водоплавающих</p>
+        </div>
+
+        <div class="icon-container">
+            🦆
+        </div>
+
+        <div class="content">
+            <div class="recipient">
+                Дорогая пациентка,
+                <span class="highlight-name">Кряква!</span>
+            </div>
+
+            <p class="message">
+                Мы заметили, что вам необходимо подточить клычок и осмотреть клювик! 
+                Приглашаем вас на профессиональную чистку клюва и осмотр перьев!
+                <br><br>
+                <i>Не волнуйтесь, у нас есть вкусные водоросли.</i>
+            </p>
+
+            <div class="details-box">
+                <div class="detail-item">📅 <strong>Дата:</strong> В любой удобный день</div>
+                <div class="detail-item">⏰ <strong>Время:</strong> В любое время</div>
+                <div class="detail-item">👨‍⚕️ <strong>Врач:</strong> В любой клинике</div>
+            </div>
+
+            <a href="#" class="btn" onclick="alert('Кря-кря! (Запись подтверждена)')">Я приду! 🦆</a>
+        </div>
+
+        <div class="footer">
+            Сделано Пёселем для утки<br>
+            Тел: 8 (800) QUACK-QUACK
+        </div>
+    </div>
+
+</body>
+</html>
